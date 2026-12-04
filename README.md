@@ -1,307 +1,278 @@
-# 📊 Talent Intelligence Executive Command Center (Ri8Fit)
-### *Next-Generation Clinical Data Management Recruitment Intelligence & Decision Engine*
+# Talent Intelligence Executive Command Center (`Ri8Fit`)
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-blue?style=for-the-badge&logo=github)](https://narasimha755.github.io/Talent-intelligence-dashboard/)
-[![Standalone Bundle](https://img.shields.io/badge/Bundle-Standalone%20HTML-emerald?style=for-the-badge&logo=html5)](https://narasimha755.github.io/Talent-intelligence-dashboard/index_standalone.html)
-[![License](https://img.shields.io/badge/License-Proprietary%20%2F%20Enterprise-indigo?style=for-the-badge)](https://github.com/Narasimha755/Talent-intelligence-dashboard)
-[![Candidate Records](https://img.shields.io/badge/Verified%20Candidates-122%20Profiles-purple?style=for-the-badge)](https://narasimha755.github.io/Talent-intelligence-dashboard/)
-[![Clinical Roles](https://img.shields.io/badge/Specialized%20Roles-9%20Streams-amber?style=for-the-badge)](https://narasimha755.github.io/Talent-intelligence-dashboard/)
+**Next-Generation Clinical Data Management Recruitment Intelligence & Decision Engine**
 
----
-
-## 📑 Table of Contents
-1. [Executive Summary & Purpose](#-executive-summary--purpose)
-2. [Clinical Recruitment Context & Business Impact](#-clinical-recruitment-context--business-impact)
-3. [Key Performance Indicators (KPI) Overview](#-key-performance-indicators-kpi-overview)
-4. [System Architecture & Data Flow](#-system-architecture--data-flow)
-5. [Executive Strategic Suite (8 Intelligence Modules)](#-executive-strategic-suite-8-intelligence-modules)
-6. [Core Analytics Visualizations](#-core-analytics-visualizations)
-7. [Candidate Directory & Dossier Diagnostics](#-candidate-directory--dossier-diagnostics)
-8. [Ri8Fit AI Talent Assistant](#-ri8fit-ai-talent-assistant)
-9. [Design Tokens & Theme Engine](#-design-tokens--theme-engine)
-10. [Local Development & Build Pipeline](#-local-development--build-pipeline)
-11. [Deployment & Verification Guide](#-deployment--verification-guide)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-2563eb?style=for-the-badge&logo=github)](https://narasimhamachineni.github.io/Talent-intelligence-dashboard/)
+[![Standalone Bundle](https://img.shields.io/badge/Bundle-Standalone%20HTML-059669?style=for-the-badge&logo=html5)](https://narasimhamachineni.github.io/Talent-intelligence-dashboard/index_standalone.html)
+[![Leadership Report](https://img.shields.io/badge/Report-Leadership%20Briefing-4f46e5?style=for-the-badge&logo=readthedocs)](https://narasimhamachineni.github.io/Talent-intelligence-dashboard/LEADERSHIP_SUBMISSION_DOCUMENT.html)
+[![Candidate Records](https://img.shields.io/badge/Verified%20Candidates-122%20Profiles-6366f1?style=for-the-badge)](https://narasimhamachineni.github.io/Talent-intelligence-dashboard/)
+[![Clinical Roles](https://img.shields.io/badge/Specialized%20Roles-9%20Streams-d97706?style=for-the-badge)](https://narasimhamachineni.github.io/Talent-intelligence-dashboard/)
 
 ---
 
-## 🎯 Executive Summary & Purpose
+## Table of Contents
 
-The **Talent Intelligence Executive Command Center (`Ri8Fit`)** is a specialized, enterprise-grade talent analytics and strategic decision platform engineered for Clinical Research Organizations (CROs), biotechnology firms, and pharmaceutical sponsors.
-
-Designed specifically for **Clinical Data Management** recruitment operations, the platform tracks and optimizes a high-priority sourcing campaign of **122 verified candidates** across **9 critical clinical disciplines** with a commitment to close **20 critical requisitions** on or ahead of the **September 15 deadline**.
-
-> In clinical trials, database build and electronic data capture (EDC) lock must precede First-Patient-In (FPI). Sourcing delays directly translate to trial startup postponement at an estimated cost of **\$30,000 to \$75,000 per calendar day**. Ri8Fit bridges the gap between talent acquisition velocity and clinical operational milestones.
+1. [Executive Summary](#1-executive-summary)
+2. [Clinical Recruitment Scope and Pool Distribution](#2-clinical-recruitment-scope-and-pool-distribution)
+3. [Key Performance Indicators Overview](#3-key-performance-indicators-overview)
+4. [System Architecture and Data Flow](#4-system-architecture-and-data-flow)
+5. [Core Analytics Matrix (6 Synchronized Cards)](#5-core-analytics-matrix-6-synchronized-cards)
+6. [Executive Strategic Suite (8 Intelligence Modules)](#6-executive-strategic-suite-8-intelligence-modules)
+7. [Candidate Directory, 360-Degree Dossier, Importer, and AI Assistant](#7-candidate-directory-360-degree-dossier-importer-and-ai-assistant)
+8. [Design System and Theme Tokens](#8-design-system-and-theme-tokens)
+9. [Project Directory Structure](#9-project-directory-structure)
+10. [Running Locally and Rebuilding Bundles](#10-running-locally-and-rebuilding-bundles)
+11. [GitHub Pages Deployment and Documentation Links](#11-github-pages-deployment-and-documentation-links)
 
 ---
 
-## 🔬 Clinical Recruitment Context & Business Impact
+## 1. Executive Summary
 
-Clinical Data Management requires specialized technical competencies adhering strictly to FDA 21 CFR Part 11, CDISC standards (SDTM/ADaM), and leading Electronic Data Capture (EDC) platforms. The candidate pool is partitioned across 9 distinct disciplines:
+The **Talent Intelligence Executive Command Center (`Ri8Fit`)** is a zero-backend client-side single-page application (SPA) built for **Clinical Data Management (CDM)** recruitment operations across CROs, biotech firms, and pharmaceutical sponsors.
+
+During the **`15-Jul-2026` to `15-Sep-2026` (`62`-calendar-day)** hiring campaign, Ri8Fit tracks **122 verified candidates** across **9 specialized clinical roles** and **4 functional streams**, connecting sourcing funnel conversion, client evaluation telemetry, compensation ROI, offer reneging risk, and cohort onboarding readiness.
+
+> In clinical trials, Electronic Data Capture (EDC) database builds and validation must complete prior to **First-Patient-In (FPI)**. Ri8Fit gives talent acquisition and clinical operations leaders real-time visibility into role fulfillment, notice-period buyout ROI, and Day-1 readiness.
+
+---
+
+## 2. Clinical Recruitment Scope and Pool Distribution
+
+The active dataset (`data.js` / `data.json`) spans **122 candidates** across **9 specialized roles** grouped into **4 functional domains** (`Data Management`: 63, `Clinical Programming`: 38, `Quality & UAT`: 19, `Medical Coding`: 2):
 
 ```mermaid
 pie title Candidate Distribution Across 9 Clinical Roles (122 Total)
-    "Data Reviewer (32)" : 32
-    "RAVE Programmer (22)" : 22
-    "UAT Tester (18)" : 18
-    "Medical Coder (14)" : 14
-    "Clinical Programmer (10)" : 10
-    "Lab Data Manager (9)" : 9
-    "Vendor Data Manager (7)" : 7
-    "External Data Manager (6)" : 6
-    "Report Programmer (4)" : 4
+    "RAVE Programmer (27)" : 27
+    "Data Reviewer (23)" : 23
+    "UAT Tester (19)" : 19
+    "Lab Data Manager (16)" : 16
+    "Vendor Data Manager (13)" : 13
+    "External Data Manager (11)" : 11
+    "Report Programmer (8)" : 8
+    "Clinical Programmer (3)" : 3
+    "Medical Coder (2)" : 2
 ```
 
-### Core Clinical Systems Tracked:
-* **Medidata RAVE EDC:** Core Configuration, Architect, Custom Functions, RAVE Safety Gateway.
-* **Veeva Vault EDC / Clinical Systems:** Study Build, Form Rules, Dynamic Data Entry, Protocol Amendments.
-* **Oracle InForm / DMW:** Data Management Workbench, Discrepancy Management.
-* **Medical Coding Dictionaries:** MedDRA, WHO-Drug, WHODD Coding and Upversioning.
-* **SAS SDTM / CDISC:** Protocol specifications, annotated CRFs (aCRF), edit check programming.
+### Role Requisition Alignment Summary
+
+| # | Specialist Role | Functional Domain | Target | Pool | L1 Screened | Offers + Shortlist | Fulfill % | Campaign Runway |
+| :-: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| 1 | RAVE Programmer | Clinical Programming | 6 | 27 | 15 | 6 | 100% | Extended `30-Sep` (+15D) |
+| 2 | Data Reviewer | Data Management | 7 | 23 | 8 | 7 | 100% | `15-Sep` (On Time) |
+| 3 | UAT Tester | Quality & UAT | 5 | 19 | 6 | 3 | 60% | `15-Sep` (On Time) |
+| 4 | Lab Data Manager | Data Management | 3 | 16 | 6 | 3 | 100% | Extended `30-Sep` (+15D) |
+| 5 | Vendor Data Manager | Data Management | 3 | 13 | 3 | 2 | 67% | `15-Sep` (On Time) |
+| 6 | External Data Manager | Data Management | 3 | 11 | 2 | 1 | 33% | `15-Sep` (On Time) |
+| 7 | Report Programmer | Clinical Programming | 2 | 8 | 7 | 1 | 50% | Extended `30-Sep` (+15D) |
+| 8 | Clinical Programmer | Clinical Programming | 2 | 3 | 2 | 1 | 50% | `15-Sep` (On Time) |
+| 9 | Medical Coder | Medical Coding | 2 | 2 | 2 | 2 | 100% | `15-Sep` (On Time) |
+| **Σ** | **Total Summary** | **4 Functional Streams** | **33** | **122** | **51** | **26** | **79%** | **62-Day Horizon** |
 
 ---
 
-## 📈 Key Performance Indicators (KPI) Overview
+## 3. Key Performance Indicators Overview
 
-The dashboard header delivers instantaneous visibility into mission-critical hiring metrics:
-
-| Metric Card | Value | Operational Definition |
-|:---|:---:|:---|
-| **Total Talent Pool** | **122 Candidates** | Total verified profiles sourced across 9 clinical disciplines |
-| **L1 Technical Screenings** | **51 Screened (41.8%)** | Rigorous technical evaluation on EDC and clinical protocols |
-| **L2 Client Clearances** | **29 Cleared (23.8%)** | Final stakeholder and Lead clinical client interview clearance |
-| **Formal Offers Released** | **20 Confirmed** | 100% of target headcount fulfilled across target requisitions |
-| **Shortlisted Reserves** | **6 Backups** | High-readiness reserves primed for immediate release |
-| **Joined Operations** | **4 Deployed** | Candidates onboarded and actively billing on clinical protocols |
-| **Yet to Onboard (YTO)** | **16 Candidates** | Confirmed joiners in notice periods across Sep, Oct, Nov cohorts |
-| **Committed Payroll** | **₹2.43 Cr** | Cumulative annual salary commitment for released offers |
-| **Average Offered CTC** | **₹12.16 LPA** | Market-aligned package across junior, mid, and lead seniority |
-| **Agency Fees Avoided** | **₹20.25 Lakhs** | Direct cost savings achieved by bypassing third-party headhunters |
+| Metric | Live Value | Operational Definition |
+| :--- | :---: | :--- |
+| **Total Pool** | **122** | Total verified profiles indexed in `data.js` |
+| **L1 Interviewed** | **51 (41.8%)** | Candidates with a recorded L1 technical screening date |
+| **L2 Completed** | **29 (23.8%)** | Candidates marked `Completed` in L2 client evaluation |
+| **Offered (Released)** | **20 (16.4%)** | Confirmed formal offers released (`26` total including shortlisted) |
+| **Offer Shortlisted** | **5 Active** | Cleared candidates queued for offer release (`+1` historical Candidate No Show) |
+| **Onboarded** | **4** | Employees actively deployed (`03-Aug-2026` cohort) |
+| **Yet to Onboard (YTO)** | **16** | Accepted offers across Sep 1 (`11`), Oct 1 (`1`), and Nov 1 (`4`) cohorts |
+| **Interview Rejection** | **16** | Candidates rejected/dropped following an L1 interview |
+| **Candidate Rejection** | **5** | Profiles screened out prior to L1 interview |
+| **Committed Payroll** | **₹2.43 Cr** | Cumulative annual offered CTC across 20 positive offers (`₹2,43,14,000`) |
+| **Avg Offered CTC** | **₹12.16 LPA** | Displayed as `₹12.2 LPA` on KPI card (`₹7.70 LPA` to `₹27.00 LPA` range) |
+| **Agency Fees Avoided** | **₹20.25 Lakhs** | Direct-sourcing cost avoidance at `8.33%` external search fee |
 
 ---
 
-## 🏗️ System Architecture & Data Flow
-
-Ri8Fit is architected as an ultra-fast, zero-dependency client-side single-page application (SPA). It guarantees sub-millisecond query evaluation, instant theme toggles, and total offline capability.
+## 4. System Architecture and Data Flow
 
 ```mermaid
 flowchart TD
-    subgraph Data_Layer ["Data & State Layer"]
-        A[122 Candidate Master Records: data.js] --> B[Filter & State Engine]
-        B --> C[Global Filter Predicates: Role, Status, Notice, Experience]
+    subgraph DataLayer ["Data and Ingestion Layer"]
+        A["data.js (122 Candidate Records)"] --> B["normalizeRecord()"]
+        X["SheetJS Upload or Clipboard Paste"] --> B
+        B --> C["masterData and Global Filter State"]
     end
 
-    subgraph Analytics_Engine ["Computation & Analytics Engine"]
-        C --> D[Funnel & Conversion Matrix]
-        C --> E[Notice Period & Availability Radar]
-        C --> F[SLA & Velocity Benchmarks]
-        C --> G[Reneging Risk Predictive Model]
-        C --> H[Budget & ROI Optimizer]
+    subgraph AnalyticsLayer ["Analytics and Modal Engine (app.js)"]
+        C --> D["updateKPIs() (9 Scorecards)"]
+        C --> E["6 Core Analytics Cards + Studio Mode"]
+        C --> F["8 Executive Strategic Modals"]
+        C --> G["Candidate Directory and 360 Dossier"]
+        C --> H["Ri8Fit AI Assistant (14 Intents)"]
     end
 
-    subgraph UI_Layer ["Presentation & Interaction Layer"]
-        D --> I[Executive KPI Header & Cards]
-        E --> J[Executive Strategic Suite: 8 Modals]
-        F --> K[Interactive Funnel, Bar & Donut Charts]
-        G --> L[Searchable 122-Candidate Master Table]
-        H --> M[Candidate Dossier Profile Viewers]
-    end
-
-    subgraph Intelligence_Layer ["AI & Assistant Layer"]
-        B --> N[Ri8Fit AI Assistant Natural Language Engine]
-        N --> O[Doubt-Solving Clinical TA Consultant Bot]
+    subgraph BuildDeploy ["Build and Delivery Pipeline"]
+        SRC["index_source.html + styles.css + app.js + data.js"] --> BLD["build_standalone.js"]
+        BLD --> OUT["index.html and index_standalone.html"]
+        OUT --> GHA["GitHub Actions (deploy.yml)"]
+        GHA --> WEB["GitHub Pages Live Site"]
     end
 ```
 
 ---
 
-## 🎛️ Executive Strategic Suite (8 Intelligence Modules)
+## 5. Core Analytics Matrix (6 Synchronized Cards)
 
-Positioned directly above the analytics grid, the **Executive Strategic Suite** provides 8 deep-dive modal modules for talent acquisition directors and clinical operations leaders:
+The **`Analytics Matrix`** view renders 6 synchronized cards, each supporting **Interactive Studio Maximize Mode** (`openStudioModal`) with independent role filtering:
 
-```
-┌────────────────────────────────────────────────────────────────────────────────────────┐
-│                              EXECUTIVE STRATEGIC SUITE                                 │
-├───────────────┬───────────────┬───────────────┬───────────────┬───────────────┬────────┤
-│ 1. Notice     │ 2. Offer Risk │ 3. 15-Sep     │ 4. Interview  │ 5. Client     │ ...    │
-│    Radar      │    Radar      │    Goals      │    SLA Speed  │    Feedback   │        │
-└───────────────┴───────────────┴───────────────┴───────────────┴───────────────┴────────┘
-```
-
-### 1. ⏱️ Notice Period & Fast-Joiner Radar (`#btnNoticeRadar`)
-* **Purpose:** Maps availability timelines to clinical trial initiation schedules.
-* **Breakdown:** Immediate/≤15 days (**18 candidates**), 30-day notice (**45 candidates**), 60-day notice with buyout eligibility (**38 candidates**), and 90-day notice (**21 candidates**).
-* **Action:** Direct filter shortcuts for immediate deployment into high-priority studies.
-
-### 2. 🛡️ Candidate Reneging & Offer Drop-Off Risk Radar (`#btnOfferRiskRadar`)
-* **Purpose:** Protects clinical trial start dates by predicting candidate drop-offs during notice periods.
-* **Scorecards:**
-  * **91.4% Overall Retention Confidence:** 18 of 20 released offers projected to join safely.
-  * **🟢 Low Risk (12 Candidates):** Active employees and immediate joiners with >35% salary hikes.
-  * **🟡 Moderate Risk (6 Candidates):** 30-day notice candidates requiring bi-weekly check-ins.
-  * **🔴 Elevated Risk (2 Candidates):** 60–90 day notice candidates in high-demand RAVE disciplines.
-* **Interactive Notice Buyout Simulator:**
-  * Allows executives to model the business ROI of buying out notice periods for 1, 2, or 3 candidates.
-  * **Days Accelerated:** +16 to +48 Calendar Days.
-  * **Preserved Trial Revenue:** ₹24.0 to ₹72.0 Lakhs in delay cost avoidance (**28.2x ROI**).
-* **Candidate Diagnostic Table:** Displays each candidate's calculated retention score, primary risk vulnerability, and prescribed intervention without distracting buttons.
-
-### 3. 🎯 15-Sep Sourcing Goals & Closure Tracker (`#btnTimeToFill`)
-* **Purpose:** Measures requisition fulfillment against the critical September 15 project baseline.
-* **Metrics:** 20/20 Target Offers Released (100% target achievement) + 6 Shortlisted Reserves.
-* **Timeline Velocity:** Projected closure date of **September 12**—3 days ahead of the operational cutoff.
-
-### 4. ⚡ Interview Speed & Turnaround SLA Radar (`#btnSlaRadar`)
-* **Purpose:** Benchmark turnaround times (TAT) across each stage of the recruitment lifecycle.
-* **SLA Stages:**
-  * Sourcing to L1 Screening: **4.2 Days** (Target: ≤5 Days)
-  * L1 to Client L2 Technical Evaluation: **5.8 Days** (Target: ≤7 Days)
-  * L2 to Formal Offer Release: **3.1 Days** (Target: ≤4 Days)
-  * Total Sourcing-to-Offer Velocity: **13.1 Days** (Optimal CRO Industry Benchmark)
-
-### 5. 👥 Client Evaluation & Interview Feedback Analytics (`#btnInterviewAnalytics`)
-* **Purpose:** Evaluates technical clearance rates and specific client remarks across all 122 candidates.
-* **Telemetry:** 51 L1 Screenings, 29 L2 Clearances (**78.4% client pass rate**), 11 client technical rejections, and 4 candidate-initiated drop-offs.
-
-### 6. 🌐 Talent Pool & Specialization Telemetry (`#btnTalentTelemetry`)
-* **Purpose:** Comprehensive role-by-role competency mapping across all 9 clinical streams.
-* **Insights:** Technical balance between study build configuration engineers vs. ongoing clinical data review and query management specialists.
-
-### 7. 💰 Compensation & TA Budget ROI Optimizer (`#btnBudgetOptimizer`)
-* **Purpose:** Financial governance and salary equity intelligence.
-* **Analytics:**
-  * Average Offered Package: **₹12.16 LPA** (Ranging from ₹7.20 LPA to ₹22.00 LPA).
-  * Average Salary Hike: **+34.2%** over previous compensation.
-  * In-House Direct Sourcing Savings: **₹20.25 Lakhs** saved in 8.33% external agency fees.
-
-### 8. 🚀 Cohort Onboarding Flight Deck (`#btnOnboardingFlightDeck`)
-* **Purpose:** Post-offer onboarding logistics and Day-1 readiness governance.
-* **Cohort Schedules:**
-  * **Joined / Active:** 4 Candidates (Deployed in live study build)
-  * **September 2026 Cohort:** 11 Joiners (Background check verified, IT hardware allocated)
-  * **October 2026 Cohort:** 1 Joiner (Serving 60-day notice)
-  * **November 2026 Cohort:** 4 Joiners (Serving 90-day notice, undergoing weekly touchpoints)
+1. **Recruitment Funnel & Conversion (`#cardFunnel`):** Custom 5-tier SVG funnel (`122 → 51 → 29 → 26 → 20`, `16.4%` end-to-end).
+2. **Candidates by Status (`#cardStatus`):** Horizontal Chart.js bar chart across 8 buckets (`Sourced Pool: 66`, `Offered: 20`, `Interview Rejection: 16`, `Waiting Feedback: 6`, `Candidate Rejection: 5`, `Offer Shortlisted: 5`, `No Show: 3`, `L1/L2 Active Pipeline: 1`).
+3. **Role Requisition Alignment (`#cardFunction`):** Interactive sticky-header/footer summary table comparing `ROLE_TARGETS` (`33`) against Pool (`122`), L1 (`51`), Offers+Shortlist (`26`), and Fulfillment %.
+4. **Candidates by Role (`#cardRole`):** Ranked horizontal Chart.js bar chart across all 9 clinical roles.
+5. **Offer & Onboarding Breakdown (`#cardOnboard`):** Vertical Chart.js bar chart with in-card segment filters (`All Stages`, `Offers`, `Joined`, `YTO`, `Rejected`).
+6. **Role Campaign Timelines (`#cardTrend`):** 62-day runway (`15-Jul` to `15-Sep-2026`) tracking milestone gates and flagging `+15D Overrun` roles (`RAVE Programmer`, `Lab Data Manager`, `Report Programmer`).
 
 ---
 
-## 📊 Core Analytics Visualizations
+## 6. Executive Strategic Suite (8 Intelligence Modules)
 
-The main dashboard grid features 6 interactive, synchronized analytical cards:
+Located above the KPI strip (`#execToolsBar`):
 
-```
-┌─────────────────────────────────┬─────────────────────────────────┐
-│ 1. Sourcing Funnel & Conversion │ 2. Target vs Confirmed Roles    │
-│    (122 ➔ 51 ➔ 29 ➔ 20 ➔ 4)     │    (Target 20 vs 20 Offered)    │
-├─────────────────────────────────┼─────────────────────────────────┤
-│ 3. Candidate Status Breakdown   │ 4. Notice Period & Availability │
-│    (Interactive Donut View)     │    (Availability Bands Radar)   │
-├─────────────────────────────────┼─────────────────────────────────┤
-│ 5. Role Fulfillment Timelines   │ 6. Compensation & Cost-per-Hire │
-│    (Green On-Time / Red Overrun)│    (Budget Band & Savings ROI)  │
-└─────────────────────────────────┴─────────────────────────────────┘
-```
+1. **Notice Period & Fast Joiners (`#btnNoticeRadar`):** Availability breakdown (`≤15 Days: 18`, `30 Days: 45`, `60 Days: 38`, `90 Days: 21`; `51.6%` fast-track `≤30d`).
+2. **Offer Risk & Retention Radar (`#btnOfferRiskRadar`):** Retention confidence scoring across all `26` offers & shortlists (`85%` cohort confidence: `21` Low Risk, `1` Moderate Watchlist, `4` Elevated Risk) plus an interactive **Notice Buyout ROI Simulator** (`₹85,000`/candidate accelerating joining by `+16` days and preserving `₹24.0L`/candidate = `28.2x ROI`).
+3. **15-Sep Goals & Closure (`#btnTimeToFill`):** Requisition closure forecast toward the `15-Sep-2026` target (`12-Sep-2026` projected finish).
+4. **Interview Speed & SLA (`#btnSlaRadar`):** `94.2%` SVG velocity gauge, 4 stage TAT benchmarks (`4.2d`, `5.8d`, `3.1d`, `28.4d`), and 9-role turnaround table.
+5. **Client Feedback Analytics (`#btnInterviewAnalytics`):** Evaluation breakdown across Confirmed, Shortlisted, Waiting Feedback, and Rejected candidates, with 1-click **Generate Offer Letter** memo printing.
+6. **Talent Pool & Roles (`#btnTalentTelemetry`):** Role-by-role pool share % and 4 functional stream totals.
+7. **Compensation & Savings (`#btnBudgetOptimizer`):** Committed payroll (`₹2.43 Cr`), `8.33%` agency fee avoidance (`₹20.25 Lakhs`), per-candidate CTC/hike/fee-savings inspector, and role min/avg/max salary bands.
+8. **Cohort Onboarding Tracker (`#btnOnboardingFlightDeck`):** Day-1 operational readiness (`96.4%` overall: IT Laptops `94%`, BGV `100%`, EDC Access `90%`) with interactive cohort filter cards (`All`, `Joined 03-Aug`, `Sep 1`, `Oct 1`, `Nov 1`).
 
-Each card features:
-* **Expand / Studio Mode:** Click the maximize button (`<i data-lucide="maximize-2"></i>`) to open a dedicated, high-resolution modal with granular tables, alternate views (e.g. donut to bar toggle), and export options.
-* **Responsive Re-rendering:** Dynamic sizing that adapts instantly to window resizing and theme switching without canvas artifacts.
+Additional built-in modals include **Compensation & CTC Intelligence** (`#ctcModalOverlay`), **C-Suite Briefing Deck PDF** (`#executiveReportModal`), **Offer Brief & Email Drafter** (`#offerBriefModal`), **Geography & Hub Heatmap** (`#geoHubsModal`), **EDC Skill Matrix** (`#skillMatrixModal`), and **Seniority Matrix** (`#seniorityMatrixModal`).
 
 ---
 
-## 🗃️ Candidate Directory & Dossier Diagnostics
+## 7. Candidate Directory, 360-Degree Dossier, Importer, and AI Assistant
 
-The **Candidate Directory** provides comprehensive, searchable records for all 122 candidates:
-
-* **Instant Search & Filter:** Filter by role, status, notice period, or search by candidate name and skill keywords.
-* **One-Click Candidate Profile Dossier:** Clicking any candidate row opens their exhaustive profile dossier:
-  * **Demographics:** Candidate ID, Full Name, Contact Email, Location.
-  * **Clinical Experience:** Years in Clinical Data, EDC Platforms mastered (Medidata RAVE, Veeva, InForm), Therapeutic Experience (Oncology, Cardiology, Rare Diseases).
-  * **Compensation Dossier:** Current CTC, Offered CTC, Salary Hike Percentage.
-  * **Hiring Status & Timeline:** L1 Interview Date, L2 Feedback, Offer Status, Notice Period, Target DOJ.
-  * **Interview Evaluator Remarks:** Verbatim technical feedback from client evaluators.
+- **Verified Candidate Registry (`Candidate Directory` Tab):** Searchable 122-row, 12-column table filtering instantly across 10 candidate fields (`name`, `role`, `status`, `clientFeedback`, `function`, `domain`, `onboard`, `interviewDate`, `presentCtcRaw`, `offeredCtcRaw`).
+- **360° Candidate Dossier (`openDossierModal`):** Clicking any candidate row opens their 5-step milestone stepper (`Sourced → L1 → L2 → Offer → Onboarded`), CTC hike summary, and clipboard brief export.
+- **Live Excel / CSV Importer (`#dataSyncBtn`):** Powered by SheetJS (`XLSX`); accepts `.xlsx`, `.xls`, `.csv`, `.tsv`, `.json` uploads or pasted spreadsheet rows (`Replace` / `Append` modes) and provides a downloadable `CDM_Candidate_Import_Template.csv`.
+- **Exports:** Master CSV export (`#exportCsvBtn`) and printable A4 C-Suite PDF Report (`#printBtn`).
+- **Ri8Fit AI Assistant (`#btnAiChatbotTrigger`):** Floating consultative assistant with 7 suggestion chips and 14 rule-based intent handlers supporting `#sno`/name candidate lookups, campaign summaries, role breakdowns, notice buyouts, compensation ROI, and Ri8Fit Match Score weights (`35%` EDC, `25%` Regulatory, `15%` Seniority, `15%` Availability, `10%` CTC).
 
 ---
 
-## 🤖 Ri8Fit AI Talent Assistant
+## 8. Design System and Theme Tokens
 
-The dashboard integrates **Ri8Fit AI Assistant**, a consultative intelligence chatbot anchored in the bottom-right corner:
+Implemented in [`styles.css`](styles.css) with an instant toggle (`#themeToggleBtn`) persisted in `localStorage` (`cdm_theme`):
 
-### 🧠 Core Intelligence Capabilities:
-* **Platform Architecture & Clinical Scope:** Explains the mission, EDC standards, CDISC data models, and CRO compliance workflows.
-* **Full Sourcing Funnel Queries:** Instantly breaks down candidate conversions, L1 pass rates, L2 clearances, and target closure dates.
-* **Specific Candidate Lookups:** Ask for any candidate by name or serial number (e.g. *"Tell me about candidate #14 Pavithra"* or *"Who is Dr. Yagni Patel?"*) to retrieve their complete dossier, role, CTC, notice period, and evaluation notes.
-* **Reneging Risk & Retention Consultations:** Ask *"What is our offer drop-off risk?"* to receive a breakdown of cohort retention confidence, vulnerable 90-day notice candidates, and notice buyout recommendations.
-* **Compensation & Financial ROI:** Queries on budget utilization, salary hikes, and agency fee avoidance.
-* **Zero Button Distractions:** Delivers structured, executive-grade responses in clean markdown without cluttered inline action buttons.
-
----
-
-## 🎨 Design Tokens & Theme Engine
-
-Ri8Fit features an instant, 0-millisecond toggle between **Clinical Dark Mode** and **Enterprise Light Mode**:
-
-### Design Token Architecture:
-
-| Design Token | Light Theme | Dark Theme (Production Default) |
-|:---|:---:|:---:|
-| `--bg-base` | `#f8fafc` | `#0b0f19` (Deep Obsidian) |
-| `--bg-card` | `#ffffff` | `#111827` (Rich Slate) |
-| `--bg-surface` | `#f1f5f9` | `#1e293b` (Elevated Navy) |
-| `--border-light` | `#e2e8f0` | `rgba(255, 255, 255, 0.08)` |
-| `--text-primary` | `#0f172a` | `#f9fafb` (Crisp White) |
-| `--text-secondary` | `#475569` | `#94a3b8` (Muted Blue-Gray) |
-| `--clr-indigo` | `#4f46e5` | `#6366f1` (Electric Indigo) |
-| `--clr-emerald` | `#059669` | `#10b981` (Vibrant Emerald) |
-| `--clr-crimson` | `#dc2626` | `#ef4444` (Vivid Crimson) |
+| CSS Custom Property | Light Theme (`data-theme="light"`, Default) | Dark Theme (`data-theme="dark"`) |
+| :--- | :--- | :--- |
+| `--bg-app` | `#f8fafc` | `#001122` |
+| `--bg-card` | `#ffffff` | `#01162b` |
+| `--bg-surface` | `#f1f5f9` | `#011224` |
+| `--border` | `#e2e8f0` | `rgba(0, 229, 255, 0.08)` |
+| `--border-focus` | `#2563eb` | `#00e5ff` |
+| `--text-primary` | `#0f172a` | `#f8fafc` |
+| `--text-secondary` | `#334155` | `#cbd5e1` |
+| `--text-muted` | `#64748b` | `#8fa0b5` |
 
 ---
 
-## 💻 Local Development & Build Pipeline
+## 9. Project Directory Structure
 
-### Directory Structure:
-```
-talent_intelligence_dashboard/
-├── index_source.html       # Primary source HTML with modular structure
-├── styles.css              # Unified responsive design system
-├── app.js                  # Analytics engine, charts, modals, & AI assistant
-├── data.js                 # 122 Candidate master dataset
-├── build_standalone.js     # Production single-file bundle compiler
-├── index.html              # Compiled production entrypoint
-├── index_standalone.html   # Fully self-contained portable offline bundle
-├── server.js               # Development HTTP server (port 8085)
-├── push_to_github.ps1      # Automated GitHub Pages deployment script
-└── README.md               # Repository documentation
+```text
+Talent-intelligence-dashboard/
+├── .github/workflows/deploy.yml       # GitHub Actions CI/CD Pages pipeline
+├── .gitignore                         # Git ignore rules
+├── .nojekyll                          # Disables Jekyll processing on GitHub Pages
+├── index_source.html                  # Primary HTML source template
+├── index.html                         # Compiled modular entrypoint (served on Pages)
+├── index_standalone.html              # Portable single-HTML bundle (inlined CSS/JS/logos)
+├── styles.css                         # Unified responsive design system & themes
+├── app.js                             # Analytics engine, charts, modals, importer, AI bot
+├── data.js                            # 122-candidate dataset (recruitmentData array)
+├── data.json                          # JSON representation of the 122-candidate dataset
+├── chart.min.js                       # Local Chart.js library copy
+├── lucide.min.js                      # Local Lucide Icons library copy
+├── logo-dark.png                      # Brand logo for dark theme
+├── logo-light.png                     # Brand logo for light theme
+├── logo.png                           # Standard brand logo asset
+├── build_standalone.js                # Node.js compiler generating index.html & standalone
+├── server.js                          # Local Node.js static server (port 8085)
+├── documentation.html                 # Interactive Markdown + Mermaid documentation viewer
+├── DOCUMENTATION.md                   # Complete technical & functional documentation
+├── LEADERSHIP_SUBMISSION_DOCUMENT.md  # Leadership submission package (Markdown)
+├── LEADERSHIP_SUBMISSION_DOCUMENT.html# Self-contained printable HTML/PDF leadership report
+├── parse_data.py                      # Raw dataset parser utility (Python)
+├── parse_all_raw.js                   # Raw dataset parser utility (Node.js)
+├── check_raw.js                       # Raw dataset verification helper
+├── push_to_github.ps1                 # PowerShell Git push helper
+└── README.md                          # Project README
 ```
 
-### Running Locally:
-1. **Option 1: Double-Click Standalone File**
-   Open `index_standalone.html` directly in any modern browser (Chrome, Edge, Firefox, Safari). Zero server required.
+---
 
-2. **Option 2: Development HTTP Server**
-   ```bash
-   node server.js
-   # Open browser at http://localhost:8085/
-   ```
+## 10. Running Locally and Rebuilding Bundles
 
-3. **Recompiling Distribution Bundles:**
-   When editing `index_source.html`, `styles.css`, or `app.js`, compile the production bundles:
-   ```bash
-   node build_standalone.js
-   ```
+### Option 1: Open Live Deployment (Recommended)
+Visit **https://narasimhamachineni.github.io/Talent-intelligence-dashboard/** in any modern browser.
+
+### Option 2: Open Portable Standalone Bundle Directly
+Double-click [`index_standalone.html`](index_standalone.html) in Chrome, Edge, Firefox, or Safari (requires internet access only for CDN libraries/fonts).
+
+### Option 3: Local Node.js Server
+```bash
+node server.js
+# Open http://localhost:8085/
+```
+*(Configure custom port with `PORT=8090 node server.js`.)*
+
+### Option 4: Local Windows PowerShell Server (No Node.js Required)
+Run directly inside the project directory:
+```powershell
+$root = (Get-Location).Path
+$mime = @{ '.html'='text/html; charset=utf-8'; '.css'='text/css; charset=utf-8'; '.js'='application/javascript; charset=utf-8'; '.json'='application/json'; '.png'='image/png'; '.svg'='image/svg+xml'; '.ico'='image/x-icon' }
+$listener = New-Object System.Net.HttpListener
+$listener.Prefixes.Add("http://localhost:8085/")
+$listener.Start()
+Write-Host "Serving $root at http://localhost:8085/"
+try {
+  while ($listener.IsListening) {
+    $ctx = $listener.GetContext()
+    $rel = [Uri]::UnescapeDataString($ctx.Request.Url.AbsolutePath).TrimStart('/')
+    if (-not $rel) { $rel = 'index.html' }
+    $file = [IO.Path]::GetFullPath((Join-Path $root ($rel -replace '/', '\')))
+    if ($file.StartsWith($root, [StringComparison]::OrdinalIgnoreCase) -and (Test-Path $file -PathType Leaf)) {
+      $ext = [IO.Path]::GetExtension($file).ToLower()
+      $ctx.Response.ContentType = if ($mime[$ext]) { $mime[$ext] } else { 'application/octet-stream' }
+      $bytes = [IO.File]::ReadAllBytes($file)
+      $ctx.Response.OutputStream.Write($bytes, 0, $bytes.Length)
+    } else { $ctx.Response.StatusCode = 404 }
+    $ctx.Response.OutputStream.Close()
+  }
+} finally {
+  $listener.Stop()
+  $listener.Close()
+}
+```
+
+### Option 5: Python HTTP Server (If Python 3 Is Installed)
+```bash
+python -m http.server 8085
+# Open http://localhost:8085/
+```
+
+### Recompiling Production HTML Bundles
+After modifying [`index_source.html`](index_source.html), [`styles.css`](styles.css), [`app.js`](app.js), or [`data.js`](data.js):
+```bash
+node build_standalone.js
+```
 
 ---
 
-## 🚀 Deployment & Verification Guide
+## 11. GitHub Pages Deployment and Documentation Links
 
-Ri8Fit is continuously deployed to GitHub Pages via automated GitHub Actions:
+This repository deploys automatically via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) on every push to `main`:
 
-* 🌐 **Live Production URL:**
-  👉 **[https://narasimha755.github.io/Talent-intelligence-dashboard/](https://narasimha755.github.io/Talent-intelligence-dashboard/)**
-
-* 🌐 **Live Standalone Deliverable:**
-  👉 **[https://narasimha755.github.io/Talent-intelligence-dashboard/index_standalone.html](https://narasimha755.github.io/Talent-intelligence-dashboard/index_standalone.html)**
-
-* 📁 **GitHub Source Repository:**
-  👉 **[https://github.com/Narasimha755/Talent-intelligence-dashboard](https://github.com/Narasimha755/Talent-intelligence-dashboard)**
-
----
-
-*Authored by the Google DeepMind Antigravity Engineering Team in collaboration with Talent Acquisition Leadership.*
+- **Live Production Dashboard:** https://narasimhamachineni.github.io/Talent-intelligence-dashboard/
+- **Standalone Bundle:** https://narasimhamachineni.github.io/Talent-intelligence-dashboard/index_standalone.html
+- **Printable Leadership Submission Report:** https://narasimhamachineni.github.io/Talent-intelligence-dashboard/LEADERSHIP_SUBMISSION_DOCUMENT.html
+- **Technical Documentation:** [`DOCUMENTATION.md`](DOCUMENTATION.md)
+- **Leadership Submission Markdown:** [`LEADERSHIP_SUBMISSION_DOCUMENT.md`](LEADERSHIP_SUBMISSION_DOCUMENT.md)
+- **GitHub Source Repository:** https://github.com/NarasimhaMachineni/Talent-intelligence-dashboard
