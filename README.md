@@ -4,6 +4,7 @@
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-2563eb?style=for-the-badge&logo=github)](https://narasimhamachineni.github.io/Talent-intelligence-dashboard/)
 [![Standalone Bundle](https://img.shields.io/badge/Bundle-Standalone%20HTML-059669?style=for-the-badge&logo=html5)](https://narasimhamachineni.github.io/Talent-intelligence-dashboard/index_standalone.html)
+[![Documentation PDF](https://img.shields.io/badge/Docs-Download%20PDF-dc2626?style=for-the-badge&logo=readthedocs)](https://narasimhamachineni.github.io/Talent-intelligence-dashboard/Talent_Intelligence_Dashboard_Documentation.pdf)
 [![Architecture](https://img.shields.io/badge/Architecture-Client--Side%20SPA-4f46e5?style=for-the-badge)](https://github.com/NarasimhaMachineni/Talent-intelligence-dashboard)
 [![Domain](https://img.shields.io/badge/Domain-Clinical%20Data%20Management-0284c7?style=for-the-badge)](https://github.com/NarasimhaMachineni/Talent-intelligence-dashboard)
 
@@ -301,8 +302,9 @@ Talent-intelligence-dashboard/
 ├── documentation.html             # HTML documentation viewer
 ├── parse_data.py                  # Raw dataset parser utility (Python)
 ├── parse_all_raw.js               # Raw dataset parser utility (Node.js)
-├── check_raw.js                   # Raw dataset verification helper
-└── README.md                      # Dashboard documentation
+├── check_raw.js                                     # Raw dataset verification helper
+├── Talent_Intelligence_Dashboard_Documentation.pdf  # Downloadable full platform documentation PDF
+└── README.md                                        # Dashboard documentation
 ```
 
 ### Running Locally
@@ -359,4 +361,5 @@ This regenerates [`index.html`](index.html) (with `?v=<timestamp>` cache-busters
 Pushes to `main` automatically run `node build_standalone.js`, verify all required entrypoints (`index.html`, `index_standalone.html`, `styles.css`, `app.js`, `data.js`), and deploy the site to GitHub Pages:
 - **Live Dashboard:** https://narasimhamachineni.github.io/Talent-intelligence-dashboard/
 - **Standalone Bundle:** https://narasimhamachineni.github.io/Talent-intelligence-dashboard/index_standalone.html
+- **Full Documentation (PDF):** https://narasimhamachineni.github.io/Talent-intelligence-dashboard/Talent_Intelligence_Dashboard_Documentation.pdf (or [`Talent_Intelligence_Dashboard_Documentation.pdf`](Talent_Intelligence_Dashboard_Documentation.pdf))
 - **Repository:** https://github.com/NarasimhaMachineni/Talent-intelligence-dashboard
